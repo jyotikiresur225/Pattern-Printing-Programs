@@ -1,0 +1,117 @@
+CUSTOM PATTERN 3
+
+Question
+
+Write a Java program to print a symmetrical diamond-shaped star pattern for a given number of rows.
+
+Explanation
+
+In this program, a symmetrical star pattern is printed using nested for loops.
+
+The pattern contains 2*n-1 rows and 2*n-1 columns, where n represents the number entered by the user.
+
+The stars are printed in a symmetrical arrangement. The first and last rows contain stars at the two ends, while the middle row contains stars in all columns. The number of stars increases towards the middle row and decreases after it.
+
+Logic
+
+1. Take the number from the user as input.
+2. Use an outer for loop starting from 1 up to 2*n-1 to control the rows.
+3. Use an inner for loop starting from 1 up to 2*n-1 to control the columns.
+4. Check the combined condition ((i >= j || i + j >= 2*n) && (i + j <= 2*n || i <= j)).
+5. If the combined condition is true, print a star followed by a space.
+6. Otherwise, print two blank spaces.
+7. After completing each row, use println() to move to the next line.
+8. Repeat the process until all rows are printed.
+
+Condition Explanation
+
+The first condition:
+
+(i >= j || i + j >= 2*n)
+
+1. i >= j
+
+Checks whether the current row number is greater than or equal to the current column number.
+
+2. i + j >= 2*n
+
+Checks whether the sum of the current row and column numbers is greater than or equal to 2*n.
+
+The OR (||) operator checks whether at least one of these conditions is true.
+
+The second condition:
+
+(i + j <= 2*n || i <= j)
+
+1. i + j <= 2*n
+
+Checks whether the sum of the current row and column numbers is less than or equal to 2*n.
+
+2. i <= j
+
+Checks whether the current row number is less than or equal to the current column number.
+
+The OR (||) operator checks whether at least one of these conditions is true.
+
+The AND (&&) operator combines both groups of conditions. A star is printed only when both groups evaluate to true. Otherwise, spaces are printed.
+
+Example Output
+enter the number
+3
+*       *
+* *   * *
+* * * * *
+* *   * *
+*       *
+
+enter the number
+4
+*           *
+* *       * *
+* * *   * * *
+* * * * * * *
+* * *   * * *
+* *       * *
+*           *
+
+enter the number
+5
+*               *
+* *           * *
+* * *       * * *
+* * * *   * * * *
+* * * * * * * * *
+* * * *   * * * *
+* * *       * * *
+* *           * *
+*               *
+
+enter the number
+6
+*                   *
+* *               * *
+* * *           * * *
+* * * *       * * * *
+* * * * *   * * * * *
+* * * * * * * * * * *
+* * * * *   * * * * *
+* * * *       * * * *
+* * *           * * *
+* *               * *
+*                   *
+
+enter the number
+7
+*                       *
+* *                   * *
+* * *               * * *
+* * * *           * * * *
+* * * * *       * * * * *
+* * * * * *   * * * * * *
+* * * * * * * * * * * * *
+* * * * * *   * * * * * *
+* * * * *       * * * * *
+* * * *           * * *
+* * *               * * *
+* *                   * *
+*                       *
