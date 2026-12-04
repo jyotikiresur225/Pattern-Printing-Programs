@@ -1,0 +1,77 @@
+CUSTOM PATTERN 4
+
+Question
+
+Write a Java program to print a symmetrical star pattern for a given number of rows.
+
+Explanation
+
+In this program, a star pattern is printed using nested for loops.
+
+The pattern contains 2*n-1 rows and n columns, where n represents the number entered by the user.
+
+The stars are printed in a symmetrical arrangement. The first row contains stars in all columns. As the row number increases, the number of stars decreases from the left side. The stars on the right side form an increasing triangular shape.
+
+Logic
+
+1. Take the number from the user as input.
+2. Use an outer for loop starting from 1 up to 2*n-1 to control the rows.
+3. Use an inner for loop starting from 1 up to n to control the columns.
+4. Check the condition (i <= j || i + j >= 2*n).
+5. If either condition is true, print a star followed by a space.
+6. Otherwise, print two blank spaces.
+7. After completing each row, use println() to move to the next line.
+8. Repeat the process until all rows are printed.
+
+Condition Explanation
+
+1. i <= j
+
+This condition checks whether the current row number is less than or equal to the current column number. If true, a star is printed.
+
+2. i + j >= 2*n
+
+This condition checks whether the sum of the current row and column numbers is greater than or equal to 2*n. If true, a star is printed.
+
+The OR (||) operator checks whether at least one of the conditions is true. If either condition is satisfied, a star is printed. Otherwise, spaces are printed.
+
+Example Output
+enter the number
+1
+* 
+
+enter the number
+2
+* * 
+  * 
+* * 
+
+enter the number
+3
+* * * 
+  * * 
+    * 
+  * * 
+* * * 
+
+enter the number
+4
+* * * * 
+  * * * 
+    * * 
+      * 
+    * * 
+  * * * 
+* * * * 
+
+enter the number
+5
+* * * * * 
+  * * * * 
+    * * * 
+      * * 
+        * 
+      * * 
+    * * * 
+  * * * * 
+* * * * * 
