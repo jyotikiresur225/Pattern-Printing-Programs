@@ -1,0 +1,97 @@
+CUSTOM PATTERN 7
+
+Question
+
+Write a Java program to print a symmetrical star pattern for a given number of rows.
+
+Explanation
+
+In this program, a symmetrical star pattern is printed using nested for loops.
+
+The pattern contains 2*n-1 rows and 2*n-1 columns, where n represents the number entered by the user.
+
+The stars are printed in the upper and lower sections of the pattern. The upper section forms a triangular shape, and the lower section forms an inverted triangular shape, creating a symmetrical arrangement.
+
+Logic
+
+1. Take the number from the user as input.
+2. Use an outer for loop starting from 1 up to 2*n-1 to control the rows.
+3. Use an inner for loop starting from 1 up to 2*n-1 to control the columns.
+4. Check the combined condition ((i <= j && i + j <= 2*n) || (i + j >= 2*n && i >= j)).
+5. If the condition is true, print a star followed by a space.
+6. Otherwise, print two blank spaces.
+7. After completing each row, use println() to move to the next line.
+8. Repeat the process until all rows are printed.
+
+Condition Explanation
+
+The first group of conditions:
+
+(i <= j && i + j <= 2*n)
+
+1. i <= j
+
+Checks whether the current row number is less than or equal to the current column number.
+
+2. i + j <= 2*n
+
+Checks whether the sum of the current row and column numbers is less than or equal to 2*n.
+
+The AND (&&) operator ensures that both conditions must be true to print a star in the upper section.
+
+The second group of conditions:
+
+(i + j >= 2*n && i >= j)
+
+1. i + j >= 2*n
+
+Checks whether the sum of the current row and column numbers is greater than or equal to 2*n.
+
+2. i >= j
+
+Checks whether the current row number is greater than or equal to the current column number.
+
+The AND (&&) operator ensures that both conditions must be true to print a star in the lower section.
+
+The OR (||) operator combines both groups. If either group is true, a star is printed. Otherwise, spaces are printed.
+
+Example output
+enter the number
+1
+* 
+
+enter the number
+2
+* * * 
+  * 
+* * * 
+
+enter the number
+3
+* * * * * 
+  * * *   
+    *     
+  * * *   
+* * * * * 
+
+enter the number
+4
+* * * * * * * 
+  * * * * *   
+    * * *     
+      *       
+    * * *     
+  * * * * *   
+* * * * * * * 
+
+enter the number
+5
+* * * * * * * * * 
+  * * * * * * *   
+    * * * * *     
+      * * *       
+        *         
+      * * *       
+    * * * * *     
+  * * * * * * *   
+* * * * * * * * * 
