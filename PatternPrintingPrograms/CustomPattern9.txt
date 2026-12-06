@@ -1,0 +1,94 @@
+CustomPattern9
+
+Question:
+Write a Java program to print a pattern using stars and spaces in a square of size (2*n-1) rows and (2*n-1) columns. The diamond-shaped region should contain spaces, and the remaining positions should contain stars.
+
+Explanation:
+1. The program accepts an integer n from the user.
+2. The outer for loop runs from 1 to 2*n-1, representing the rows.
+3. The inner for loop runs from 1 to 2*n-1, representing the columns.
+4. The if condition checks whether the current position (i, j) lies inside the diamond-shaped region.
+5. If all the conditions are true, the program prints two spaces.
+6. Otherwise, it prints a star followed by a space.
+7. After completing each row, println() moves the cursor to the next line.
+
+Logic:
+The program uses four conditions to identify the diamond-shaped region:
+- i+j >= n+1 checks the upper-left boundary.
+- j-i <= n-1 checks the upper-right boundary.
+- i-j <= n-1 checks the lower-left boundary.
+- i+j <= 3*n-1 checks the lower-right boundary.
+
+All four conditions are joined using the AND (&&) operator. Therefore, the position must satisfy all four conditions to be considered inside the diamond.
+
+Condition Explanation:
+- If all four conditions are true, spaces are printed.
+- If even one condition is false, a star is printed.
+
+Thus, the program prints stars outside the diamond and spaces inside it.
+
+Example output
+n = 3
+enter the number
+3
+* *   * * 
+*       * 
+
+*       * 
+* *   * * 
+
+n = 4
+enter the number
+4
+* * *   * * * 
+* *       * * 
+*           * 
+
+*           * 
+* *       * * 
+* * *   * * * 
+
+n = 5
+enter the number
+5
+* * * *   * * * * 
+* * *       * * * 
+* *           * * 
+*               * 
+
+*               * 
+* *           * * 
+* * *       * * * 
+* * * *   * * * * 
+
+n = 6
+enter the number
+6
+* * * * *   * * * * * 
+* * * *       * * * * 
+* * *           * * * 
+* *               * * 
+*                   * 
+
+*                   * 
+* *               * * 
+* * *           * * * 
+* * * *       * * * * 
+* * * * *   * * * * * 
+
+n = 7
+enter the number
+7
+* * * * * *   * * * * * * 
+* * * * *       * * * * * 
+* * * *           * * * * 
+* * *               * * * 
+* *                   * * 
+*                       * 
+
+*                       * 
+* *                   * * 
+* * *               * * * 
+* * * *           * * * * 
+* * * * *       * * * * * 
+* * * * * *   * * * * * * 
