@@ -1,0 +1,62 @@
+HollowPattern1
+
+Question:
+Write a Java program to print a hollow triangular pattern using stars based on the row and column positions.
+
+Explanation:
+1. The program accepts an integer n from the user.
+2. The outer for loop runs from 1 to n, representing the rows.
+3. The inner for loop runs from 1 to n, representing the columns.
+4. The if condition checks whether the current position is on the main diagonal, first column, or last row.
+5. If any of these conditions is true, the program prints a star followed by a space.
+6. Otherwise, it prints two spaces.
+7. After completing each row, println() moves the cursor to the next line.
+
+Logic:
+The program uses three conditions joined by the OR (||) operator:
+
+1. i == j checks the main diagonal positions.
+2. j == 1 checks the first column.
+3. i == n checks the last row.
+
+Condition Explanation:
+- If any one of the three conditions is true, a star is printed.
+- If all three conditions are false, spaces are printed.
+
+Thus, the program creates a hollow right-angled triangular pattern with stars along the first column, main diagonal, and bottom row.
+
+Example Output
+n = 1
+enter the number
+1
+* 
+
+n = 2
+enter the number
+2
+*   
+* * 
+
+n = 3
+enter the number
+3
+*     
+* *   
+* * * 
+
+n = 4
+enter the number
+4
+*       
+* *     
+*   *   
+* * * * 
+
+n = 5
+enter the number
+5
+*         
+* *       
+*   *     
+*     *   
+* * * * * 
