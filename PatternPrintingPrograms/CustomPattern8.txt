@@ -1,0 +1,97 @@
+CUSTOM PATTERN 8
+
+Question
+
+Write a Java program to print a symmetrical diamond-shaped star pattern for a given number of rows.
+
+Explanation
+
+In this program, a symmetrical diamond-shaped star pattern is printed using nested for loops.
+
+The pattern contains 2*n-1 rows and 2*n-1 columns, where n represents the number entered by the user.
+
+The stars are printed in a diamond shape. The first row contains a single star in the center. The number of stars increases towards the middle row, which contains stars in all columns. After the middle row, the number of stars decreases symmetrically.
+
+Logic
+
+1. Take the number from the user as input.
+2. Use an outer for loop starting from 1 up to 2*n-1 to control the rows.
+3. Use an inner for loop starting from 1 up to 2*n-1 to control the columns.
+4. Check the combined condition ((i + j >= n + 1 && j - i <= n - 1) && (i - j <= n - 1 && i + j <= 3*n - 1)).
+5. If the combined condition is true, print a star followed by a space.
+6. Otherwise, print two blank spaces.
+7. After completing each row, use println() to move to the next line.
+8. Repeat the process until all rows are printed.
+
+Condition Explanation
+
+The first group of conditions:
+
+(i + j >= n + 1 && j - i <= n - 1)
+
+1. i + j >= n + 1
+
+Checks whether the sum of the current row and column numbers is greater than or equal to n + 1.
+
+2. j - i <= n - 1
+
+Checks whether the difference between the current column and row numbers is less than or equal to n - 1.
+
+The AND (&&) operator ensures that both conditions must be true.
+
+The second group of conditions:
+
+(i - j <= n - 1 && i + j <= 3*n - 1)
+
+1. i - j <= n - 1
+
+Checks whether the difference between the current row and column numbers is less than or equal to n - 1.
+
+2. i + j <= 3*n - 1
+
+Checks whether the sum of the current row and column numbers is less than or equal to 3*n - 1.
+
+The AND (&&) operator ensures that both conditions must be true.
+
+The outer AND (&&) operator combines both groups. A star is printed only when all four conditions are satisfied. Otherwise, spaces are printed.
+
+Example Output
+enter the number
+1
+* 
+
+enter the number
+2
+  *   
+* * * 
+  *   
+
+enter the number
+3
+    *     
+  * * *   
+* * * * * 
+  * * *   
+    *     
+
+enter the number
+4
+      *         
+    * * *       
+  * * * * *     
+* * * * * * * 
+  * * * * *     
+    * * *       
+      *         
+
+enter the number
+5
+        *             
+      * * *           
+    * * * * *         
+  * * * * * * *       
+* * * * * * * * *     
+  * * * * * * *       
+    * * * * *         
+      * * *           
+        *             
