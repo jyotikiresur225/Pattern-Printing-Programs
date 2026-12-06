@@ -1,0 +1,73 @@
+CustomPattern10
+
+Question:
+Write a Java program to print a pattern using stars based on diagonal, horizontal, and vertical conditions in a square of size (2*n-1) rows and (2*n-1) columns.
+
+Explanation:
+1. The program accepts an integer n from the user.
+2. The outer for loop runs from 1 to 2*n-1, representing the rows.
+3. The inner for loop runs from 1 to 2*n-1, representing the columns.
+4. The if condition checks four different positions where stars should be printed.
+5. If any one of the conditions is true, the program prints a star followed by a space.
+6. Otherwise, it prints two spaces.
+7. After completing each row, println() moves the cursor to the next line.
+
+Logic:
+The program uses four conditions joined by the OR (||) operator:
+
+1. i+j == 2*n checks the diagonal line from the top-right direction towards the bottom-left direction.
+2. i == n prints stars across the middle row.
+3. j == 2*n-1 && i <= n prints stars in the rightmost column from the first row to the middle row.
+4. j == 1 && i >= n prints stars in the leftmost column from the middle row to the last row.
+
+Condition Explanation:
+- If at least one of the four conditions is true, a star is printed.
+- If all four conditions are false, spaces are printed.
+
+Thus, the program creates a pattern using a diagonal, a middle horizontal line, and two vertical line segments.
+
+Example Output
+n = 1
+enter the number
+1
+* 
+
+n = 2
+enter the number
+2
+    * 
+* * * 
+*     
+
+n = 3
+enter the number
+3
+        * 
+      * * 
+* * * * * 
+* *       
+*         
+
+n = 4
+enter the number
+4
+            * 
+          * * 
+        *   * 
+* * * * * * * 
+*   *       
+* *         
+*           
+
+n = 5
+enter the number
+5
+                * 
+              * * 
+            *   * 
+          *     * 
+* * * * * * * * * 
+*     *           
+*   *             
+* *               
+*                 
