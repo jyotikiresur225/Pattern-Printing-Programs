@@ -1,0 +1,72 @@
+HollowPattern10
+
+Question:
+Write a Java program to print a hollow diamond-shaped pattern using stars based on the row and column positions.
+
+Explanation:
+1. The program accepts an integer n from the user.
+2. The outer for loop runs from 1 to 2*n-1, representing the rows.
+3. The inner for loop runs from 1 to 2*n-1, representing the columns.
+4. The if condition checks whether the current position lies on any of the four diagonal boundaries of the diamond.
+5. If any of these conditions is true, the program prints a star followed by a space.
+6. Otherwise, it prints two spaces.
+7. After completing each row, println() moves the cursor to the next line.
+
+Logic:
+The program uses four conditions joined by the OR (||) operator:
+
+1. i + j == n + 1 checks the upper-left diagonal boundary.
+2. i - j == n - 1 checks the lower-left diagonal boundary.
+3. j - i == n - 1 checks the upper-right diagonal boundary.
+4. i + j == 3*n - 1 checks the lower-right diagonal boundary.
+
+Condition Explanation:
+- If any one of the four conditions is true, a star is printed.
+- If all four conditions are false, spaces are printed.
+
+Thus, the program creates a hollow diamond-shaped pattern with stars along all four diagonal boundaries.
+
+Example Output
+n = 1
+
+* 
+
+
+n = 2
+
+  *   
+*   * 
+  *   
+
+
+n = 3
+
+    *     
+  *   *   
+*       * 
+  *   *   
+    *     
+
+
+n = 4
+
+      *       
+    *   *     
+  *       *   
+*           * 
+  *       *   
+    *   *     
+      *       
+
+
+n = 5
+
+        *         
+      *   *       
+    *       *     
+  *           *   
+*               * 
+  *           *   
+    *       *     
+      *   *       
+        *         
