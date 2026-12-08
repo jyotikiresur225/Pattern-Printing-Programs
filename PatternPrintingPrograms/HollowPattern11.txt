@@ -1,0 +1,79 @@
+Question:
+
+Write a Java program to print a hollow pattern using diagonal and horizontal boundary conditions.
+
+Explanation:
+
+The program takes an integer n as input from the user.
+
+The outer for loop runs from 1 to 2*n-1 and controls the number of rows.
+
+The inner for loop runs from 1 to 2*n-1 and controls the number of columns.
+
+The if condition checks whether the current position belongs to the main diagonal, secondary diagonal, first row, or last row. If any one of these conditions is true, a star is printed. Otherwise, spaces are printed.
+
+Logic:
+
+1. The main diagonal is printed using i == j.
+2. The secondary diagonal is printed using i + j == 2*n.
+3. The first row is printed using i == 1.
+4. The last row is printed using i == 2*n-1.
+
+Condition Explanation:
+
+i == j checks whether the row number and column number are equal. This prints the main diagonal.
+
+i + j == 2*n checks whether the sum of the row number and column number equals 2*n. This prints the secondary diagonal.
+
+i == 1 checks whether the current row is the first row.
+
+i == 2*n-1 checks whether the current row is the last row.
+
+The || (OR) operator combines all four conditions. If at least one condition is true, the program prints "* ". If all conditions are false, it prints two spaces.
+
+After each row, println() moves the cursor to the next line.
+
+Example Output
+n = 1
+
+* 
+
+
+n = 2
+
+* * * 
+  *   
+* * * 
+
+
+n = 3
+
+* * * * * 
+  *   *   
+    *     
+  *   *   
+* * * * * 
+
+
+n = 4
+
+* * * * * * * 
+  *       *   
+    *   *     
+      *       
+    *   *     
+  *       *   
+* * * * * * * 
+
+
+n = 5
+
+* * * * * * * * * 
+  *           *   
+    *       *     
+      *   *       
+        *         
+      *   *       
+    *       *     
+  *           *   
+* * * * * * * * * 
