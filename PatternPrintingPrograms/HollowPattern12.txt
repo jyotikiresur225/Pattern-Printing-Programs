@@ -1,0 +1,84 @@
+Question:
+
+Write a Java program to print a hollow pattern using horizontal and vertical boundary conditions.
+
+Explanation:
+
+The program takes an integer n as input from the user.
+
+The outer for loop runs from 1 to 2*n-1 and controls the number of rows.
+
+The inner for loop runs from 1 to 2*n-1 and controls the number of columns.
+
+The if condition checks whether the current position belongs to the first row, middle row, last row, or the specified vertical boundaries.
+
+If any of these conditions is true, a star is printed. Otherwise, spaces are printed.
+
+Logic:
+
+1. The first row is printed using i == 1.
+2. The middle row is printed using i == n.
+3. The last row is printed using i == 2*n-1.
+4. The left vertical boundary is printed using j == 1 && i <= n.
+5. The right vertical boundary is printed using j == 2*n-1 && i >= n.
+
+Condition Explanation:
+
+i == 1 checks whether the current row is the first row.
+
+i == n checks whether the current row is the middle row.
+
+i == 2*n-1 checks whether the current row is the last row.
+
+j == 1 && i <= n checks whether the current column is the first column and the row number is less than or equal to n. This prints the left vertical boundary from the first row to the middle row.
+
+j == 2*n-1 && i >= n checks whether the current column is the last column and the row number is greater than or equal to n. This prints the right vertical boundary from the middle row to the last row.
+
+The || (OR) operator combines all the conditions. If any one condition is true, the program prints "* ". If all conditions are false, it prints two spaces.
+
+After each row, println() moves the cursor to the next line.
+
+Example Output
+n = 1
+
+* 
+
+
+n = 2
+
+* * * 
+* * * 
+* * * 
+
+
+n = 3
+
+* * * * * 
+*         
+* * * * * 
+        * 
+* * * * * 
+
+
+n = 4
+
+* * * * * * * 
+*             
+*             
+* * * * * * * 
+            * 
+            * 
+* * * * * * * 
+
+
+n = 5
+
+* * * * * * * * * 
+*                 
+*                 
+*                 
+* * * * * * * * * 
+                * 
+                * 
+                * 
+* * * * * * * * * 
