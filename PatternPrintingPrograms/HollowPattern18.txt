@@ -1,0 +1,71 @@
+Question:
+
+Write a Java program to print an X-shaped pattern using diagonal conditions.
+
+Explanation:
+
+The program takes an integer n as input from the user.
+
+The outer for loop runs from 1 to 2*n-1 and controls the number of rows.
+
+The inner for loop runs from 1 to 2*n-1 and controls the number of columns.
+
+The if condition checks whether the current position belongs to the main diagonal or the secondary diagonal.
+
+If either condition is true, a star is printed. Otherwise, spaces are printed.
+
+Logic:
+
+1. The main diagonal is printed using i == j.
+2. The secondary diagonal is printed using i + j == 2*n.
+
+Condition Explanation:
+
+i == j checks whether the row number and column number are equal. This prints the main diagonal from the top-left corner to the bottom-right corner.
+
+i + j == 2*n checks whether the sum of the row number and column number equals 2*n. This prints the secondary diagonal from the top-right corner to the bottom-left corner.
+
+The || (OR) operator combines both conditions. If either condition is true, the program prints "* ". If both conditions are false, it prints two spaces.
+
+After each row, println() moves the cursor to the next line.
+
+Example Output
+n = 1
+
+* 
+
+n = 2
+
+*   * 
+  *   
+*   * 
+
+n = 3
+
+*       * 
+  *   *   
+    *     
+  *   *   
+*       * 
+
+n = 4
+
+*           * 
+  *       *   
+    *   *     
+      *       
+    *   *     
+  *       *   
+*           * 
+
+n = 5
+
+*               * 
+  *           *   
+    *       *     
+      *   *       
+        *         
+      *   *       
+    *       *     
+  *           *   
+*               * 
