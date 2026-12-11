@@ -1,0 +1,65 @@
+Question
+
+Write a Java program to print an inverted pyramid pattern using stars.
+
+Explanation
+
+The program takes an integer n from the user.
+
+The outer for loop runs from i = 1 to n. It controls the number of rows.
+
+The inner for loop runs from j = 1 to 2*n-1. It controls the number of columns.
+
+The if condition checks whether the current column position belongs to the inverted pyramid.
+
+Logic
+
+The condition is:
+
+i <= j && i+j <= 2*n
+
+The first condition, i <= j, ensures that the star starts from the current row number.
+
+The second condition, i+j <= 2*n, ensures that the stars stop at the correct column position on the right side.
+
+Both conditions must be true because the && operator is used.
+
+If both conditions are true, the program prints a star followed by a space.
+
+Otherwise, it prints blank spaces.
+
+After completing each row, System.out.println() moves the cursor to the next line.
+
+Condition Explanation
+
+i <= j: Checks whether the column number is greater than or equal to the row number.
+
+i+j <= 2*n: Checks whether the sum of the row and column numbers is less than or equal to twice the input number.
+
+Together, these conditions print fewer stars in every next row, forming an inverted pyramid.
+
+Example Output
+n = 1
+*
+
+n = 2
+* * *
+  *
+
+n = 3
+* * * * *
+  * * *
+    *
+
+n = 4
+* * * * * * *
+  * * * * *
+    * * *
+      *
+
+n = 5
+* * * * * * * * *
+  * * * * * * *
+    * * * * *
+      * * *
+        *
