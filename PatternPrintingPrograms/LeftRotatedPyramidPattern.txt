@@ -1,0 +1,63 @@
+Question
+
+Write a Java program to print a left rotated pyramid pattern using stars.
+
+Explanation
+
+The program takes an integer n from the user.
+The outer for loop runs from i = 1 to 2*n-1 and controls the rows.
+The inner for loop runs from j = 1 to n and controls the columns.
+The if condition checks two conditions to decide where stars should be printed.
+
+Logic
+
+The condition is:
+i+j >= n+1 && i-j <= n-1
+The first condition, i+j >= n+1, determines the starting position of stars in the upper half of the pattern.
+The second condition, i-j <= n-1, determines the starting position of stars in the lower half of the pattern.
+The && operator ensures that both conditions must be true to print a star.
+If both conditions are true, the program prints a star followed by a space. Otherwise, it prints blank spaces.
+
+Condition Explanation
+i: Represents the current row number.
+j: Represents the current column number.
+n: Represents the number entered by the user.
+i+j >= n+1: Checks whether the sum of the row and column numbers is greater than or equal to n+1.
+i-j <= n-1: Checks whether the difference between the row and column numbers is less than or equal to n-1.
+The number of stars increases until the middle row and then decreases, forming a left rotated pyramid pattern.
+
+Examle Output
+n = 1
+*
+
+n = 2
+  *
+* *
+  *
+
+n = 3
+    *
+  * *
+* * *
+  * *
+    *
+
+n = 4
+      *
+    * *
+  * * *
+* * * *
+  * * *
+    * *
+      *
+
+n = 5
+        *
+      * *
+    * * *
+  * * * *
+* * * * *
+  * * * *
+    * * *
+      * *
+        *
