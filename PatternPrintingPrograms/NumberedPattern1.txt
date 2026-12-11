@@ -1,0 +1,65 @@
+Question
+
+Write a Java program to print a numbered pattern using nested for loops.
+
+Explanation
+
+The program takes an integer n from the user.
+
+The outer for loop runs from i = 1 to n and controls the rows.
+
+The inner for loop runs from j = 1 to n and controls the columns.
+
+The if condition checks whether the row number is greater than or equal to the column number.
+
+Logic
+
+The condition is:
+
+i >= j
+
+If the condition is true, the program prints the column number j followed by a space.
+
+Otherwise, it prints blank spaces.
+
+In the first row, only the number 1 is printed. In the second row, numbers 1 and 2 are printed. This continues until the last row, which prints numbers from 1 to n.
+
+After completing each row, System.out.println() moves the cursor to the next line.
+
+Condition Explanation
+
+i: Represents the current row number.
+
+j: Represents the current column number.
+
+n: Represents the number entered by the user.
+
+i >= j: Checks whether the current row number is greater than or equal to the current column number.
+
+When the condition is true, the column number is printed. Otherwise, blank spaces are printed.
+
+Example Output
+n = 1
+1
+
+n = 2
+1
+1 2
+
+n = 3
+1
+1 2
+1 2 3
+
+n = 4
+1
+1 2
+1 2 3
+1 2 3 4
+
+n = 5
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
