@@ -1,0 +1,69 @@
+Question
+
+Write a Java program to print a numbered pattern in decreasing order using nested for loops.
+
+Explanation
+
+The program takes an integer n from the user.
+
+The outer for loop runs from i = 1 to n and controls the rows.
+
+Inside the outer loop, an integer variable a is initialized with the current row number i.
+
+The inner for loop runs from j = 1 to n and controls the columns.
+
+The if condition checks whether the row number is greater than or equal to the column number.
+
+Logic
+
+The condition is:
+
+i >= j
+
+If the condition is true, the program prints the value of a followed by a space.
+
+The expression a-- prints the current value of a and then decreases it by 1.
+
+For example, when i = 3, the variable a starts at 3 and prints 3, 2, and 1.
+
+The else block is commented out, so no blank spaces are printed for the remaining columns.
+
+After completing each row, System.out.println() moves the cursor to the next line.
+
+Condition Explanation
+
+i: Represents the current row number.
+
+j: Represents the current column number.
+
+a: Stores the starting number for each row and decreases after every print.
+
+n: Represents the number entered by the user.
+
+i >= j: Checks whether the current row number is greater than or equal to the current column number. If true, the current value of a is printed.
+
+Example Output
+n = 1
+1
+
+n = 2
+1
+2 1
+
+n = 3
+1
+2 1
+3 2 1
+
+n = 4
+1
+2 1
+3 2 1
+4 3 2 1
+
+n = 5
+1
+2 1
+3 2 1
+4 3 2 1
+5 4 3 2 1
