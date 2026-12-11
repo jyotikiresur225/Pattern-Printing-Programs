@@ -1,0 +1,67 @@
+Question
+
+Write a Java program to print a left inverted triangle pattern using stars.
+
+Explanation
+
+The program takes an integer n from the user.
+
+The outer for loop runs from i = 1 to n and controls the rows.
+
+The inner for loop runs from j = 1 to n and controls the columns.
+
+The if condition checks whether the sum of the row number and column number is less than or equal to n + 1.
+
+If the condition is true, the program prints a star followed by a space.
+
+Otherwise, it prints blank spaces.
+
+Logic
+
+The condition is:
+
+i + j <= n + 1
+
+This condition determines the positions where stars should be printed.
+
+In the first row, n stars are printed. In every next row, the number of stars decreases by one.
+
+After completing each row, System.out.println() moves the cursor to the next line.
+
+Condition Explanation
+
+i: Represents the current row number.
+
+j: Represents the current column number.
+
+n: Represents the number entered by the user.
+
+i + j <= n + 1: Checks whether the sum of the current row and column numbers is less than or equal to n + 1.
+
+When the condition is true, a star is printed; otherwise, blank spaces are printed.
+
+Example Output
+n = 1
+*
+
+n = 2
+* *
+*
+
+n = 3
+* * *
+* *
+*
+
+n = 4
+* * * *
+* * *
+* *
+*
+
+n = 5
+* * * * *
+* * * *
+* * *
+* *
+*
