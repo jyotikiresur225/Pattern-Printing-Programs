@@ -1,0 +1,69 @@
+Question
+
+Write a Java program to print an inverted numbered pattern using the modulus operator.
+
+Explanation
+
+The program takes an integer n from the user.
+
+The outer for loop runs from i = 1 to n and controls the rows.
+
+The inner for loop runs from j = 1 to n and controls the columns.
+
+The if condition checks whether the sum of the row number and column number is less than or equal to n + 1.
+
+Logic
+
+The condition is:
+
+i + j <= n + 1
+
+If the condition is true, the program prints j % 2 followed by a space.
+
+The modulus operator (%) returns the remainder after division.
+
+When j is odd, j % 2 returns 1.
+
+When j is even, j % 2 returns 0.
+
+Otherwise, the program prints blank spaces.
+
+In every next row, one value is removed from the right side, forming an inverted triangular pattern.
+
+Condition Explanation
+
+i: Represents the current row number.
+
+j: Represents the current column number.
+
+n: Represents the number entered by the user.
+
+i + j <= n + 1: Checks whether the sum of the current row and column numbers is less than or equal to n + 1.
+
+j % 2: Prints 1 for odd column numbers and 0 for even column numbers.
+
+EXAMPLE OUTPUT
+n = 1
+1
+
+n = 2
+1 0
+1
+
+n = 3
+1 0 1
+1 0
+1
+
+n = 4
+1 0 1 0
+1 0 1
+1 0
+1
+
+n = 5
+1 0 1 0 1
+1 0 1 0
+1 0 1
+1 0
+1
