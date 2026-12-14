@@ -1,0 +1,71 @@
+NumberPattern12
+
+Question
+
+Write a Java program to print a centered number pyramid in which the numbers increase from 1 towards the middle and then decrease back to 1 in each row.
+
+Explanation
+
+The program takes the value of n from the user and uses two nested for loops to print the pattern.
+
+The outer loop (i) controls the rows, and the inner loop (j) controls the columns. The inner loop runs from 1 to 2*n-1 to provide enough columns for the pyramid.
+
+The variable a is initialized to 1 at the beginning of every row. The first if condition checks whether the current column belongs to the pyramid. If it does, the second if condition checks whether j is less than n.
+
+When j is less than n, the program prints a and increments it using a++. Otherwise, it prints a and decrements it using a--. This creates an increasing and decreasing number sequence.
+
+If the column does not belong to the pyramid, blank spaces are printed to maintain the centered shape.
+
+Logic
+
+1. Read the number of rows from the user.
+2. Run the outer loop from i = 1 to i <= n.
+3. Initialize a = 1 for every row.
+4. Run the inner loop from j = 1 to j <= 2*n-1.
+5. Check whether the current position belongs to the pyramid.
+6. If j < n, print the number and increment it.
+7. Otherwise, print the number and decrement it.
+8. Print spaces for positions outside the pyramid.
+9. Move to the next row.
+
+Condition Explanation
+
+i+j >= n+1 checks the left boundary of the pyramid.
+
+j-i <= n-1 checks the right boundary of the pyramid.
+
+The && operator means both conditions must be true to print a number.
+
+j < n checks whether the current column is before the middle column.
+
+a++ prints the current value and then increments it by 1.
+
+a-- prints the current value and then decrements it by 1.
+
+The else block prints blank spaces when the position is outside the pyramid.
+
+Example Output
+n = 1
+1
+
+n = 2
+  1
+1 2 1
+
+n = 3
+    1
+  1 2 1
+1 2 3 2 1
+
+n = 4
+      1
+    1 2 1
+  1 2 3 2 1
+1 2 3 4 3 2 1
+
+n = 5
+        1
+      1 2 1
+    1 2 3 2 1
+  1 2 3 4 3 2 1
+1 2 3 4 5 4 3 2 1
