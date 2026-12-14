@@ -1,0 +1,77 @@
+Question
+
+Write a Java program to print a centered number pyramid using nested for loops.
+
+Explanation
+
+The program takes an integer n from the user.
+
+The outer for loop runs from i = 1 to n and controls the rows.
+
+Inside the outer loop, an integer variable a is initialized to 1. It stores the number to be printed in each row.
+
+The inner for loop runs from j = 1 to 2*n-1 and controls the columns.
+
+The if condition contains two conditions connected using the && operator.
+
+Logic
+
+The condition is:
+
+i+j >= n+1 && j-i <= n-1
+
+The first condition, i+j >= n+1, determines the starting position of numbers in each row.
+
+The second condition, j-i <= n-1, determines the ending position of numbers in each row.
+
+Both conditions must be true to print a number.
+
+If both conditions are true, the program prints the current value of a followed by a space.
+
+The expression a++ prints the current value and then increases it by 1.
+
+Otherwise, the program prints blank spaces.
+
+The variable a is reset to 1 at the beginning of every row.
+
+Condition Explanation
+
+i: Represents the current row number.
+
+j: Represents the current column number.
+
+n: Represents the number entered by the user.
+
+a: Stores the number to be printed and increases after every print.
+
+i+j >= n+1: Checks the starting boundary for printing numbers.
+
+j-i <= n-1: Checks the ending boundary for printing numbers.
+
+The && operator ensures that both conditions must be true. The number of values increases by two in each row, forming a centered number pyramid.
+
+Example Output
+n = 1
+1
+
+n = 2
+  1
+1 2 3
+
+n = 3
+    1
+  1 2 3
+1 2 3 4 5
+
+n = 4
+      1
+    1 2 3
+  1 2 3 4 5
+1 2 3 4 5 6 7
+
+n = 5
+        1
+      1 2 3
+    1 2 3 4 5
+  1 2 3 4 5 6 7
+1 2 3 4 5 6 7 8 9
