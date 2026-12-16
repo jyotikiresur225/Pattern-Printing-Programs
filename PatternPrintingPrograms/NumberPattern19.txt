@@ -1,0 +1,83 @@
+NumberPattern19
+
+Question
+
+Write a Java program to print a diamond-shaped pattern using 0 and 1, where odd-numbered rows print 1 and even-numbered rows print 0.
+
+Explanation
+
+The program takes the number of rows from the user and uses two nested for loops to print the diamond pattern.
+
+The outer loop (i) runs from 1 to 2*n-1 because the diamond contains 2*n-1 rows. The inner loop (j) also runs from 1 to 2*n-1 to control the columns.
+
+The program uses four conditions connected by the && operator to identify the positions that belong to the diamond.
+
+If all four conditions are true, the program prints i%2. The modulus operator (%) returns the remainder after division by 2. Therefore, odd row numbers print 1 and even row numbers print 0.
+
+If the conditions are not satisfied, blank spaces are printed to maintain the diamond shape.
+
+Logic
+
+1. Read the number of rows from the user.
+2. Run the outer loop from i = 1 to i <= 2*n-1.
+3. Run the inner loop from j = 1 to j <= 2*n-1.
+4. Check all four conditions to identify the diamond positions.
+5. If all conditions are true, print i%2.
+6. Otherwise, print blank spaces.
+7. Move to the next row.
+
+Condition Explanation
+
+i+j >= n+1 checks the upper-left boundary of the diamond.
+
+j-i <= n-1 checks the upper-right boundary of the diamond.
+
+i-j <= n-1 checks the lower-left boundary of the diamond.
+
+i+j <= 3*n-1 checks the lower-right boundary of the diamond.
+
+The && operator means all four conditions must be true to print a value.
+
+i%2 returns the remainder when i is divided by 2.
+
+For odd values of i, i%2 returns 1.
+
+For even values of i, i%2 returns 0.
+
+The else block prints blank spaces when the position is outside the diamond.
+
+Example Output
+n = 1
+1
+
+n = 2
+  1
+0 0 0
+  1
+
+n = 3
+    1
+  0 0 0
+1 1 1 1 1
+  0 0 0
+    1
+
+n = 4
+      1
+    0 0 0
+  1 1 1 1 1
+0 0 0 0 0 0 0
+  1 1 1 1 1
+    0 0 0
+      1
+
+n = 5
+        1
+      0 0 0
+    1 1 1 1 1
+  0 0 0 0 0 0 0
+1 1 1 1 1 1 1 1 1
+  0 0 0 0 0 0 0
+    1 1 1 1 1
+      0 0 0
+        1
