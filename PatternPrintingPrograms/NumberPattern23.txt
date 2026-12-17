@@ -1,0 +1,83 @@
+Question
+
+Write a Java program to print a number pattern in an hourglass shape. Each row contains numbers that increase from 1 and then decrease back to 1.
+
+Explanation
+
+The program takes the value of n from the user.
+
+The outer for loop runs from 1 to 2*n-1 to print the rows.
+
+For every row, the variable a is initialized to 1.
+
+The inner for loop runs from 1 to 2*n-1 to check which positions should contain numbers and which positions should contain spaces.
+
+Logic
+
+The program uses two conditions connected by the OR operator to create the hourglass shape.
+
+The first condition prints numbers in the upper half of the pattern.
+
+The second condition prints numbers in the lower half of the pattern.
+
+If either condition is true, the program prints numbers.
+
+If j is less than n, the program prints a and increments it using a++.
+
+Otherwise, it prints a and decrements it using a--.
+
+This creates an increasing and decreasing number sequence in every row.
+
+Condition Explanation
+
+i <= j checks whether the column number is greater than or equal to the row number.
+
+i + j <= 2*n checks the right boundary of the upper half.
+
+i + j >= 2*n checks the left boundary of the lower half.
+
+i >= j checks whether the row number is greater than or equal to the column number.
+
+The && operator means both conditions in that group must be true.
+
+The || operator means either the first group or the second group can be true.
+
+If neither group is true, the program prints blank spaces.
+
+Finally, System.out.println() moves the cursor to the next line.
+
+Example Output
+n = 1
+1
+
+n = 2
+1 2 1
+  1
+1 2 1
+
+n = 3
+1 2 3 2 1
+  1 2 1
+    1
+  1 2 1
+1 2 3 2 1
+
+n = 4
+1 2 3 4 3 2 1
+  1 2 3 2 1
+    1 2 1
+      1
+    1 2 1
+  1 2 3 2 1
+1 2 3 4 3 2 1
+
+n = 5
+1 2 3 4 5 4 3 2 1
+  1 2 3 4 3 2 1
+    1 2 3 2 1
+      1 2 1
+        1
+      1 2 1
+    1 2 3 2 1
+  1 2 3 4 3 2 1
+1 2 3 4 5 4 3 2 1
