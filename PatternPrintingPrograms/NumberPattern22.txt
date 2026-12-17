@@ -1,0 +1,79 @@
+Question
+
+Write a Java program to print a diamond number pattern. Each row contains numbers that decrease from the row number to 1 and then increase back to the row number. The pattern should be printed in a diamond shape.
+
+Explanation
+
+The program takes the value of n from the user.
+
+The outer for loop runs from 1 to 2*n-1 to print the rows of the diamond.
+
+The variable a stores the starting number for each row.
+
+If i is less than or equal to n, a is assigned the value of i. Otherwise, a is assigned 2*n-i. This makes the row numbers increase in the upper half and decrease in the lower half of the diamond.
+
+The inner for loop runs from 1 to 2*n-1 to print the numbers and spaces in each row.
+
+Logic
+
+The four conditions determine the diamond shape.
+
+If all four conditions are true, the program prints numbers. Otherwise, it prints spaces.
+
+When j is less than n, the program prints a and decreases its value using a--.
+
+When j is greater than or equal to n, the program prints a and increases its value using a++.
+
+This creates a sequence that decreases up to 1 and then increases back to the row number.
+
+Condition Explanation
+
+i + j >= n + 1 checks the left boundary of the diamond.
+
+j - i <= n - 1 checks the upper-right boundary.
+
+i - j <= n - 1 checks the lower-left boundary.
+
+i + j <= 3*n - 1 checks the right boundary of the diamond.
+
+The && operator means all four conditions must be true to print a number.
+
+If any condition is false, the program prints blank spaces.
+
+Finally, System.out.println() moves the cursor to the next line after each row.
+
+Example Output
+n = 1
+1
+
+n = 2
+  1
+2 1 2
+  1
+
+n = 3
+    1
+  2 1 2
+3 2 1 2 3
+  2 1 2
+    1
+
+n = 4
+      1
+    2 1 2
+  3 2 1 2 3
+4 3 2 1 2 3 4
+  3 2 1 2 3
+    2 1 2
+      1
+
+n = 5
+        1
+      2 1 2
+    3 2 1 2 3
+  4 3 2 1 2 3 4
+5 4 3 2 1 2 3 4 5
+  4 3 2 1 2 3 4
+    3 2 1 2 3
+      2 1 2
+        1
