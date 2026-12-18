@@ -1,0 +1,65 @@
+Question
+
+Write a Java program to print a pyramid pattern using stars. The pyramid should have n rows, with stars increasing in each row.
+
+Explanation
+
+The program takes the value of n from the user.
+
+The outer for loop runs from 1 to n and controls the rows.
+
+The inner for loop runs from 1 to 2*n-1 and controls the columns.
+
+For every position, the program checks two conditions to decide whether to print a star or a blank space.
+
+Logic
+
+The program uses two conditions connected by the AND operator to create a pyramid shape.
+
+The first condition checks the left boundary of the pyramid.
+
+The second condition checks the right boundary of the pyramid.
+
+When both conditions are true, the program prints a star followed by a space.
+
+Otherwise, it prints blank spaces.
+
+As the row number increases, the number of stars also increases, forming a centered pyramid.
+
+Condition Explanation
+
+i + j >= n + 1 checks whether the column position is within the left boundary of the pyramid.
+
+j - i <= n - 1 checks whether the column position is within the right boundary of the pyramid.
+
+The && operator means both conditions must be true to print a star.
+
+If either condition is false, the program prints blank spaces.
+
+Finally, System.out.println() moves the cursor to the next line after each row.
+
+Example Output
+n = 1
+*
+
+n = 2
+  *
+* * *
+
+n = 3
+    *
+  * * *
+* * * * *
+
+n = 4
+      *
+    * * *
+  * * * * *
+* * * * * * *
+
+n = 5
+        *
+      * * *
+    * * * * *
+  * * * * * * *
+* * * * * * * * *
