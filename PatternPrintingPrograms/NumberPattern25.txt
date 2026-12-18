@@ -1,0 +1,85 @@
+Question
+
+Write a Java program to print an hourglass-shaped number pattern using alternating 1s and 0s.
+
+Explanation
+
+The program takes the value of n from the user.
+
+The outer for loop runs from 1 to 2*n-1 to print the rows.
+
+For every row, the variable a is initialized to 1.
+
+The inner for loop runs from 1 to 2*n-1 to check the positions where numbers should be printed.
+
+Logic
+
+The program uses two groups of conditions connected by the OR operator to create an hourglass shape.
+
+The first group identifies the upper half of the pattern.
+
+The second group identifies the lower half of the pattern.
+
+Whenever either group is true, the program prints the current value of a.
+
+After printing, the statement a = 1-a changes the value of a.
+
+If a is 1, it becomes 0.
+
+If a is 0, it becomes 1.
+
+This produces alternating 1s and 0s in every row.
+
+Condition Explanation
+
+i <= j checks whether the column number is greater than or equal to the row number.
+
+i + j <= 2*n checks the boundary of the upper half.
+
+i + j >= 2*n checks the boundary of the lower half.
+
+i >= j checks whether the row number is greater than or equal to the column number.
+
+The && operator means both conditions in a group must be true.
+
+The || operator means either group of conditions can be true to print a number.
+
+If neither group is true, the program prints blank spaces.
+
+Finally, System.out.println() moves the cursor to the next line.
+
+Example Output
+n = 1
+1
+
+n = 2
+1 0 1
+  1
+1 0 1
+
+n = 3
+1 0 1 0 1
+  1 0 1
+    1
+  1 0 1
+1 0 1 0 1
+
+n = 4
+1 0 1 0 1 0 1
+  1 0 1 0 1
+    1 0 1
+      1
+    1 0 1
+  1 0 1 0 1
+1 0 1 0 1 0 1
+
+n = 5
+1 0 1 0 1 0 1 0 1
+  1 0 1 0 1 0 1
+    1 0 1 0 1
+      1 0 1
+        1
+      1 0 1
+    1 0 1 0 1
+  1 0 1 0 1 0 1
+1 0 1 0 1 0 1 0 1
