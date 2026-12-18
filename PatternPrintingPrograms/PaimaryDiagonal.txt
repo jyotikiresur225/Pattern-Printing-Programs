@@ -1,0 +1,59 @@
+Question
+
+Write a Java program to print a square pattern containing stars only along the primary diagonal. The remaining positions should contain blank spaces.
+
+Explanation
+
+The program takes the value of n from the user.
+
+The outer for loop runs from 1 to n and controls the rows.
+
+The inner for loop also runs from 1 to n and controls the columns.
+
+For every position, the program checks whether the row number and column number are equal.
+
+Logic
+
+The primary diagonal contains positions where the row number is equal to the column number.
+
+If the condition is true, the program prints a star followed by a space.
+
+Otherwise, it prints blank spaces.
+
+After completing each row, System.out.println() moves the cursor to the next line.
+
+Condition Explanation
+
+i == j checks whether the row number is equal to the column number.
+
+When i and j are equal, a star is printed.
+
+When i and j are not equal, blank spaces are printed.
+
+This creates a diagonal line of stars from the top-left corner to the bottom-right corner of the square.
+
+Example Output
+n = 1
+*
+
+n = 2
+*   
+  *
+
+n = 3
+*     
+  *   
+    *
+
+n = 4
+*       
+  *     
+    *   
+      *
+
+n = 5
+*         
+  *       
+    *     
+      *   
+        *
