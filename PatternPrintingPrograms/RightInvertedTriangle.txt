@@ -1,0 +1,63 @@
+Question
+
+Write a Java program to print a right-aligned inverted triangle pattern using stars.
+
+Explanation
+
+The program takes the value of n from the user.
+
+The outer for loop runs from 1 to n and controls the rows.
+
+The inner for loop also runs from 1 to n and controls the columns.
+
+For every position, the program checks whether the column number is greater than or equal to the row number.
+
+Logic
+
+The program uses the condition i <= j to decide where to print stars.
+
+If the condition is true, it prints a star followed by a space.
+
+Otherwise, it prints blank spaces.
+
+In the first row, stars are printed in all n columns.
+
+In each following row, the number of stars decreases by one and the blank spaces increase.
+
+This creates a right-aligned inverted triangle.
+
+Condition Explanation
+
+i <= j checks whether the row number is less than or equal to the column number.
+
+When the condition is true, a star is printed.
+
+When the condition is false, blank spaces are printed.
+
+Finally, System.out.println() moves the cursor to the next line after each row.
+
+Example Output
+n = 1
+*
+
+n = 2
+* *
+  *
+
+n = 3
+* * *
+  * *
+    *
+
+n = 4
+* * * *
+  * * *
+    * *
+      *
+
+n = 5
+* * * * *
+  * * * *
+    * * *
+      * *
+        *
