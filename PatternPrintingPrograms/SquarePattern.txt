@@ -1,0 +1,59 @@
+Question
+
+Write a Java program to print a solid square pattern using stars.
+
+Explanation
+
+The program takes the value of n from the user.
+
+The outer for loop runs from 1 to n and controls the rows.
+
+The inner for loop also runs from 1 to n and controls the columns.
+
+For every iteration of the inner loop, the program prints a star followed by a space.
+
+Logic
+
+The program uses two nested for loops to print a square.
+
+The outer loop determines the number of rows.
+
+The inner loop determines the number of stars in each row.
+
+Since both loops run from 1 to n, the program prints n rows and n stars in every row.
+
+After completing each row, System.out.println() moves the cursor to the next line.
+
+Condition Explanation
+
+There is no if condition in this program.
+
+The inner loop directly prints a star during every iteration.
+
+The outer loop repeats the inner loop n times, creating a square pattern.
+
+Example Output
+n = 1
+*
+
+n = 2
+* *
+* *
+
+n = 3
+* * *
+* * *
+* * *
+
+n = 4
+* * * *
+* * * *
+* * * *
+* * * *
+
+n = 5
+* * * * *
+* * * * *
+* * * * *
+* * * * *
+* * * * *
