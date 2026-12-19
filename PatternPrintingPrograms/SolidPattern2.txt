@@ -1,0 +1,65 @@
+Question
+
+Write a Java program to print a solid parallelogram pattern using stars, where each row shifts one position to the right.
+
+Explanation
+
+The program takes the value of n from the user.
+
+The outer for loop runs from 1 to n and controls the rows.
+
+The inner for loop runs from 1 to 2*n-1 and controls the columns.
+
+For every position, the program checks two conditions to decide whether to print a star or a blank space.
+
+Logic
+
+The program uses two conditions connected by the AND operator to create a parallelogram shape.
+
+The first condition checks the starting position of the stars in each row.
+
+The second condition checks the ending position of the stars in each row.
+
+When both conditions are true, the program prints a star followed by a space.
+
+Otherwise, it prints blank spaces.
+
+Each row contains exactly n stars. The starting position shifts one column to the right in every new row.
+
+Condition Explanation
+
+i <= j checks whether the column number is greater than or equal to the row number.
+
+j - i <= n - 1 checks whether the difference between the column and row numbers is not greater than n-1.
+
+The && operator means both conditions must be true to print a star.
+
+If either condition is false, the program prints blank spaces.
+
+Finally, System.out.println() moves the cursor to the next line after each row.
+
+Example Output
+n = 1
+*
+
+n = 2
+* *
+  * *
+
+n = 3
+* * *
+  * * *
+    * * *
+
+n = 4
+* * * *
+  * * * *
+    * * * *
+      * * * *
+
+n = 5
+* * * * *
+  * * * * *
+    * * * * *
+      * * * * *
+        * * * * *
